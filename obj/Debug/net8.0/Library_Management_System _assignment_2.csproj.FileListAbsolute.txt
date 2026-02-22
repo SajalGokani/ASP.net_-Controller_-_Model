@@ -1,0 +1,28 @@
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\bin\Debug\net8.0\appsettings.json
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\bin\Debug\net8.0\Library_Management_System _assignment_2.staticwebassets.endpoints.json
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\bin\Debug\net8.0\Library_Management_System _assignment_2.exe
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\bin\Debug\net8.0\Library_Management_System _assignment_2.deps.json
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\bin\Debug\net8.0\Library_Management_System _assignment_2.runtimeconfig.json
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\bin\Debug\net8.0\Library_Management_System _assignment_2.dll
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\bin\Debug\net8.0\Library_Management_System _assignment_2.pdb
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\obj\Debug\net8.0\Library_Management_System _assignment_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\obj\Debug\net8.0\Library_Management_System _assignment_2.AssemblyInfoInputs.cache
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\obj\Debug\net8.0\Library_Management_System _assignment_2.AssemblyInfo.cs
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\obj\Debug\net8.0\Library_Management_System _assignment_2.csproj.CoreCompileInputs.cache
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\obj\Debug\net8.0\Library_Management_System _assignment_2.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\obj\Debug\net8.0\scopedcss\bundle\Library_Management_System _assignment_2.styles.css
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\obj\Debug\net8.0\Library_Management_System _assignment_2.dll
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\obj\Debug\net8.0\refint\Library_Management_System _assignment_2.dll
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\obj\Debug\net8.0\Library_Management_System _assignment_2.pdb
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\obj\Debug\net8.0\Library_Management_System _assignment_2.genruntimeconfig.cache
+C:\Users\gokan\source\repos\Library_Management_System _assignment_2\obj\Debug\net8.0\ref\Library_Management_System _assignment_2.dll
